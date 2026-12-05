@@ -29,6 +29,23 @@ export const superBlockStages = [
     ]
   },
   {
+    stageName: 'Upcoming Curriculum',
+    superBlocks: [
+      {
+        name: 'Python Programming Fundamentals',
+        path: 'python-programming-fundamentals'
+      },
+      {
+        name: 'Algorithms and Data Structures',
+        path: 'algorithms-and-data-structures'
+      },
+      {
+        name: 'Front End Development',
+        path: 'front-end-development'
+      }
+    ]
+  },
+  {
     stageName: 'English for Developers',
     superBlocks: [
       {
